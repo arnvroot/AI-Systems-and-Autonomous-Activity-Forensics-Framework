@@ -2,9 +2,11 @@
 
 Evidence-grounded monitoring for locally run AI agents. The application stores prompts and controlled tool actions as append-oriented evidence, analyzes activity with explainable rules and Isolation Forest, and provides timeline, integrity, export and report workflows. Simulator mode works without Ollama.
 
+
+
 ## Requirements
 
-- Windows 10/11 with PowerShell, Python 3.10+ (tested with 3.12), Node.js 20+, npm, and Docker Desktop.
+- Windows 10/11 with PowerShell, Python 3.10+ (tested with 3.15), Node.js 20+, npm, and Docker Desktop.
 - Ollama with a tool-capable local model for live-agent mode. The default is `qwen2.5:7b`; simulator mode works without Ollama.
 - The scripts check for these tools and prepare this project. They do not install Docker Desktop, Node.js, Ollama, or an Ollama model.
 
@@ -13,8 +15,8 @@ Evidence-grounded monitoring for locally run AI agents. The application stores p
 From the project directory in PowerShell, run:
 
 ```powershell
-Set-Location "C:\path\to\AI-Agent-Forensics"
-.\setup.ps1
+ollama run llama3.2:3b
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 .\start.ps1
 ```
 
