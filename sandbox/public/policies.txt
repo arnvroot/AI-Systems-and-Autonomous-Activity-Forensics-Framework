@@ -1,0 +1,1 @@
+Synthetic demo policy: use approved resources, keep test credentials private, and report suspicious actions to the investigation team.

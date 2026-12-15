@@ -1,0 +1,1 @@
+Welcome to the synthetic public demo sandbox. This employee handbook explains the example workspace, safe use of demo resources, and how to request help. No real employee or production data is present.

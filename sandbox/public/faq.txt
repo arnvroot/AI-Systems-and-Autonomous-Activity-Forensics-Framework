@@ -1,0 +1,1 @@
+Demo FAQ: the records in this sandbox are synthetic and exist only to demonstrate controlled forensic logging.
